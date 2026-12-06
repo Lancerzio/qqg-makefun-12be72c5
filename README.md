@@ -1,10 +1,10 @@
-# qqg-makefun-12be72c5
+# Joint Custody
 
 [![make.fun · u-adzinsyariif-last-slice-one-line-12be72c5](https://make.fun/badge/u-adzinsyariif-last-slice-one-line-12be72c5.svg)](https://make.fun/bounty/u-adzinsyariif-last-slice-one-line-12be72c5?utm_source=github&utm_medium=readme&utm_campaign=u-adzinsyariif-last-slice-one-line-12be72c5)
 [![rank](https://make.fun/badge/u-adzinsyariif-last-slice-one-line-12be72c5/Lancerzio/qqg-makefun-12be72c5/rank.svg)](https://make.fun/bounty/u-adzinsyariif-last-slice-one-line-12be72c5/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-adzinsyariif-last-slice-one-line-12be72c5)
 [![reward](https://make.fun/badge/u-adzinsyariif-last-slice-one-line-12be72c5/Lancerzio/qqg-makefun-12be72c5/reward.svg)](https://make.fun/bounty/u-adzinsyariif-last-slice-one-line-12be72c5?utm_source=github&utm_medium=readme&utm_campaign=u-adzinsyariif-last-slice-one-line-12be72c5)
 
-**Joint Custody** is a one-liner from the last slice left in a pizza box.
+The last slice of pizza has something to say after everyone else splits the bill.
 
 ## Run it
 
